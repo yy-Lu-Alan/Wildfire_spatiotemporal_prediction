@@ -9,7 +9,7 @@
 
 # ---- Load data --------------------------------------------------------------
 # FIRE_YEAR, DISCOVERY_DOY, FIRE_SIZE (acres), LATITUDE, LONGITUDE, STATE
-wildfires <- read_csv("data/wildfires_sample_100k.csv", show_col_types = FALSE) %>%
+wildfires <- read_csv("Dataset/wildfires_sample_100k.csv.gz", show_col_types = FALSE) %>%
   select(FIRE_YEAR, DISCOVERY_DOY, FIRE_SIZE, LATITUDE, LONGITUDE, STATE) %>%
   mutate(STATE = as.factor(STATE))
 
@@ -145,8 +145,8 @@ panel_fire <- panel_fire %>%
   ungroup()
 
 # ---- NEW predictor: elevation (geodata, 30 arc-second, USA) ------------------
-# Downloads the raster into data/ on first run (git-ignored).
-ele_data <- elevation_30s(country = "USA", path = "data")
+# Downloads the raster into Dataset/ on first run (git-ignored).
+ele_data <- elevation_30s(country = "USA", path = "Dataset")
 grid_info <- panel_fire %>%
   distinct(lat_bin, lon_bin)
 grid_info <- grid_info %>%
