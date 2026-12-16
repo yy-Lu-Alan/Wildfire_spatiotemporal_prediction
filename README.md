@@ -5,7 +5,7 @@ This project turns ~100k historical U.S. wildfire records (1992–2015) into a g
 > Final project for **STA 141A (Fundamentals of Statistical Data Science), UC Davis**. Individual project.
 > Language: **R**
 
-![Spatial pattern of next-month notable-fire rate](figures/eda1_spatial_pattern.png)
+![Spatial pattern of next-month notable-fire rate](Figures/eda1_spatial_pattern.png)
 
 ---
 
@@ -25,17 +25,17 @@ This project turns ~100k historical U.S. wildfire records (1992–2015) into a g
 | Random Forest (500 trees, mtry = 4) | original 12 + 3 new | 0.683 | −1.48% |
 | **GBM** (400 trees, depth 3, lr = 0.02) | original 12 + 3 new | **0.741** | **+6.9%** |
 
-![AUC by validation year](figures/cv_auc_by_year.png)
+![AUC by validation year](Figures/cv_auc_by_year.png)
 
 **Variable importance (final GBM):** among the new predictors, elevation is clearly useful (relative influence ≈ 10.5), while the 3-month small and medium/large fire indicators add little (≈ 0.3 and ≈ 0.0). `size_roll12` is much stronger than `size_roll3`, which suggests that long-term fire history carries more signal than the most recent months.
 
-![GBM variable importance](figures/gbm_variable_importance.png)
+![GBM variable importance](Figures/gbm_variable_importance.png)
 
 ## Exploratory analysis
 
 | Seasonality | Elevation |
 |---|---|
-| ![Seasonality](figures/eda2_seasonality.png) | ![Elevation](figures/eda5_elevation.png) |
+| ![Seasonality](Figures/eda2_seasonality.png) | ![Elevation](Figures/eda5_elevation.png) |
 
 - There is strong seasonality: risk rises from April and peaks in July. California is well above the rest of the U.S.
 - Grid cells with any fire in the previous 3 months have a higher next-month risk, which points to temporal persistence.
@@ -74,7 +74,7 @@ Bold = new predictors added in this project.
 │   └── wildfire_prediction.Rmd   # full course report (narrative + code)
 ├── data/
 │   └── wildfires_sample_100k.csv
-└── figures/                 # plots used in this README
+└── Figures/                 # plots used in this README
 ```
 
 ## How to reproduce
