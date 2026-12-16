@@ -65,17 +65,21 @@ Bold = new predictors added in this project.
 ```
 ├── README.md
 ├── R/
-│   ├── 00_setup.R           # libraries, output folders
-│   ├── 01_preprocessing.R   # grid-month panel + feature engineering
-│   ├── 02_eda.R             # exploratory plots
-│   ├── 03_modeling.R        # time-aware CV, AUC, variable importance
-│   └── run_all.R            # runs the full pipeline
-├── report/
-│   └── wildfire_prediction.Rmd   # full course report (narrative + code)
-├── data/
-│   └── wildfires_sample_100k.csv
-└── Figures/                 # plots used in this README
+│   ├── setup.R           # libraries, output folder
+│   ├── preprocessing.R   # grid-month panel + feature engineering
+│   ├── eda.R             # exploratory plots
+│   ├── modeling.R        # time-aware CV, AUC, variable importance
+│   └── run_all.R         # runs the full pipeline
+├── Dataset/
+│   ├── README.md
+│   └── wildfires_sample_100k.csv.gz
+├── Figures/              # plots used in this README
+└── report/
+    ├── STA141A_Final_Project.Rmd    # original course report (narrative + code)
+    └── STA141A_Final_Project.html   # rendered report, open in a browser
 ```
+
+The scripts in `R/` reproduce the same analysis as the report, split into steps. `report/` keeps the original submission as-is.
 
 ## How to reproduce
 
@@ -87,6 +91,8 @@ source("R/run_all.R")
 ```
 
 The first run downloads the USA elevation raster via `geodata::elevation_30s()` (internet required). The spatial map uses `annotation_borders()`, which requires ggplot2 ≥ 4.0.
+
+To read the full report without running anything, download `report/STA141A_Final_Project.html` and open it in a browser.
 
 ## Limitations and future work
 
