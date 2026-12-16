@@ -74,12 +74,12 @@ Bold = new predictors added in this project.
 │   ├── README.md
 │   └── wildfires_sample_100k.csv.gz
 ├── Figures/              # plots used in this README
-└── report/
+└── Report/
     ├── STA141A_Final_Project.Rmd    # original course report (narrative + code)
     └── STA141A_Final_Project.html   # rendered report, open in a browser
 ```
 
-The scripts in `R/` reproduce the same analysis as the report, split into steps. `report/` keeps the original submission as-is.
+The scripts in `R/` reproduce the same analysis as the report, split into steps. `Report/` keeps the original submission as-is.
 
 ## How to reproduce
 
@@ -92,7 +92,7 @@ source("R/run_all.R")
 
 The first run downloads the USA elevation raster via `geodata::elevation_30s()` (internet required). The spatial map uses `annotation_borders()`, which requires ggplot2 ≥ 4.0.
 
-To read the full report without running anything, download `report/STA141A_Final_Project.html` and open it in a browser.
+To read the full report without running anything, download `Report/STA141A_Final_Project.html` and open it in a browser.
 
 ## Limitations and future work
 
@@ -103,6 +103,6 @@ To read the full report without running anything, download `report/STA141A_Final
 
 ## Data
 
-https://www.kaggle.com/datasets/rtatman/188-million-us-wildfires
+- Wildfire records: https://www.kaggle.com/datasets/rtatman/188-million-us-wildfires
 
-https://cran.r-project.org/web/packages/geodata/index.html
+- Elevation: https://cran.r-project.org/web/packages/geodata/index.html
